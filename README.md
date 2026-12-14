@@ -27,5 +27,8 @@ Run manual tests:
 java -cp out com.airtribe.meditrack.test.TestRunner
 ```
 
-## Notes
-The CSV implementation is intentionally simple and uses comma-separated fields. Values containing commas are normalized to spaces. This is suitable for the assignment's introductory CSV requirement, not a full RFC 4180 CSV parser.
+## Assigment Submission
+- Project: MediTrack - Clinic and Appointment Managemnet System
+- Language: Core Java
+- Testing: Manual TestRunner
+- Status: Initial implementation Completed.
